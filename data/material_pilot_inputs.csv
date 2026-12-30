@@ -1,0 +1,24 @@
+input,label,value,source or reason
+"Blended ballast bought, t (2025/26)",evidence,179354,Network Rail Annual Report and Accounts 2026
+Blend as share of ballast bought,evidence,0.18,Network Rail Annual Report and Accounts 2026
+Used stone in the blend,evidence,0.5,Network Rail Annual Report and Accounts 2026
+Germany: used share of ballast laid (2025),evidence,0.117,"Deutsche Bahn Integrated Report 2025, ESRS E5"
+"New aggregates, kg CO2e per t",evidence,7.80307,"UK Government GHG conversion factors 2026, revised"
+"Closed-loop aggregates, kg CO2e per t",evidence,3.22398,"UK Government GHG conversion factors 2026, revised"
+"Freight train incl. fuel supply, kg CO2e per t km",evidence,0.03274,"UK Government GHG conversion factors 2026, revised"
+"Rail delivered, t (2024/25)",evidence,89800,Network Rail Annual Report and Accounts 2025
+"Rail reused, feet (2024/25)",evidence,5000,Network Rail Annual Report and Accounts 2025
+"Rail weight, kg per m",assumption,60,"60E1 section, the heaviest common GB rail; lighter rail lowers the reused tonnage"
+"Germany: reprofiled rail reused, t (2025)",evidence,4975,"Deutsche Bahn Integrated Report 2025, ESRS E5"
+"Germany: rail steel used, t (2025)",evidence,243000,"Deutsche Bahn Integrated Report 2025, ESRS E5"
+"New rail, t CO2e per t, factory gate",evidence,2.94,"British Steel rails and sections EPD, 31 July 2026"
+"End-of-life recycling credit, t CO2e per t",evidence,1.74,"British Steel rails and sections EPD, 31 July 2026"
+Sleepers delivered (2024/25),evidence,375000,Network Rail Annual Report and Accounts 2025
+"Germany: reconditioned sleepers laid, thousand",evidence,202,"Deutsche Bahn Integrated Report 2025, ESRS E5"
+"Germany: concrete sleepers laid, thousand",evidence,3302,"Deutsche Bahn Integrated Report 2025, ESRS E5"
+"Germany: concrete sleepers, thousand t",evidence,978,"Deutsche Bahn Integrated Report 2025, ESRS E5"
+"New concrete, kg CO2e per t",evidence,118.80307,"UK Government GHG conversion factors 2026, revised"
+"Swedish limit per sleeper with fastenings, kg CO2e",evidence,58,"Trafikverket requirement quoted in Lund thesis, 2026"
+Relays serviced,evidence,737,Unipart case study
+"Relay saving, GBP",evidence,600000,Unipart case study
+"Relay saving, kg CO2",evidence,1121,Unipart case study
